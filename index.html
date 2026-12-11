@@ -1,0 +1,325 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Camden Eggers — Music Technology, Audio Production and Sound Design Portfolio">
+  <title>Camden Eggers | Music Technology</title>
+  <style>
+    :root {
+      --bg: #101214;
+      --panel: #191d21;
+      --text: #f2f2f0;
+      --muted: #9ba3aa;
+      --accent: #a4b9ca;
+      --line: #30363c;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.65;
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { color: white; }
+
+    .container {
+      width: min(1050px, 88%);
+      margin: auto;
+    }
+
+    header {
+      padding: 24px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .logo {
+      font-weight: bold;
+      letter-spacing: 2px;
+      color: white;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 22px;
+      flex-wrap: wrap;
+      font-size: 13px;
+    }
+
+    .hero {
+      padding: 110px 0 95px;
+      max-width: 800px;
+    }
+
+    .eyebrow {
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-size: 12px;
+    }
+
+    h1 {
+      font-size: clamp(42px, 7vw, 76px);
+      line-height: 1.08;
+      margin: 18px 0;
+      letter-spacing: -3px;
+    }
+
+    h2 {
+      font-size: 30px;
+      margin-bottom: 12px;
+    }
+
+    .intro {
+      color: var(--muted);
+      font-size: 18px;
+      max-width: 650px;
+    }
+
+    section {
+      padding: 65px 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .section-intro {
+      color: var(--muted);
+      max-width: 650px;
+      margin-bottom: 32px;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+
+    .project {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 25px;
+    }
+
+    .project h3 { margin-top: 0; }
+    .project p, .muted { color: var(--muted); }
+
+    .tag {
+      display: inline-block;
+      color: var(--accent);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 8px;
+    }
+
+    .media-placeholder {
+      background: var(--panel);
+      border: 1px dashed #48515a;
+      border-radius: 10px;
+      padding: 25px;
+      margin: 20px 0;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    .media-placeholder iframe {
+      width: 100%;
+      border: 0;
+      border-radius: 6px;
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .skills span {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      padding: 8px 13px;
+      border-radius: 5px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 30px 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    @media (max-width: 650px) {
+      .projects { grid-template-columns: 1fr; }
+      .hero { padding: 75px 0; }
+      nav { align-items: flex-start; flex-direction: column; }
+      .nav-links { gap: 14px; }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <a class="logo" href="#">CAMDEN EGGERS</a>
+        <div class="nav-links">
+          <a href="#projects">Projects</a>
+          <a href="#audio">Audio</a>
+          <a href="#skills">Skills</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="hero">
+      <div class="eyebrow">Music Technology · Audio Production</div>
+      <h1>Sound, technology<br> & creative work.</h1>
+      <p class="intro">
+        I'm Camden Eggers, a Music Technology graduate focused on
+        music production, audio engineering, sound design, and
+        interactive audio.
+      </p>
+      <p><a href="#projects">Explore selected work ↓</a></p>
+    </div>
+
+    <section id="projects">
+      <div class="eyebrow">01 / Selected Work</div>
+      <h2>Projects</h2>
+      <p class="section-intro">
+        A selection of creative and technical work across music,
+        sound design, and audio technology.
+      </p>
+
+      <div class="projects">
+        <article class="project">
+          <div class="tag">Music Production</div>
+          <h3>Original Electronic Music</h3>
+          <p>
+            An original three-track electronic release exploring
+            trance, house, synthesis, vocal processing, and
+            electronic arrangement.
+          </p>
+        </article>
+
+        <article class="project">
+          <div class="tag">Theatrical Sound Design</div>
+          <h3>The 39 Steps</h3>
+          <p>
+            Sound design and QLab cue programming, including
+            playback organization and theatrical audio workflows.
+          </p>
+        </article>
+
+        <article class="project">
+          <div class="tag">Game Audio</div>
+          <h3>Interactive Audio Research</h3>
+          <p>
+            Research into spatialization and procedural audio
+            techniques in contemporary video games.
+          </p>
+        </article>
+
+        <article class="project">
+          <div class="tag">Audio Engineering</div>
+          <h3>Recording & Mixing</h3>
+          <p>
+            Practical work involving signal flow, recording,
+            routing, mixing, mastering, and audio equipment.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="audio">
+      <div class="eyebrow">02 / Listening Room</div>
+      <h2>Audio & Video</h2>
+      <p class="section-intro">
+        Selected recordings, productions, demonstrations, and
+        technical examples.
+      </p>
+
+      <div class="media-placeholder">
+        SoundCloud audio players will go here.
+      </div>
+
+      <div class="media-placeholder">
+        YouTube video embeds will go here.
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="eyebrow">03 / Technical</div>
+      <h2>Tools & Skills</h2>
+      <div class="skills">
+        <span>FL Studio</span>
+        <span>Reaper</span>
+        <span>QLab</span>
+        <span>Sound Design</span>
+        <span>Recording</span>
+        <span>Mixing & Mastering</span>
+        <span>Signal Flow</span>
+        <span>Serum</span>
+        <span>Zenology</span>
+        <span>Surge XT</span>
+        <span>FMOD</span>
+        <span>Wwise</span>
+        <span>Unity</span>
+        <span>Unreal Engine</span>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="eyebrow">04 / Background</div>
+      <h2>About</h2>
+      <p class="section-intro">
+        I graduated from Eastern Washington University with a
+        bachelor's degree in Music Technology. My work combines
+        creative music production with technical audio practice,
+        including recording, sound design, and interactive audio.
+      </p>
+      <p class="muted">
+        More professional experience and project details coming soon.
+      </p>
+    </section>
+
+    <section id="contact">
+      <div class="eyebrow">05 / Get in Touch</div>
+      <h2>Contact</h2>
+      <p class="section-intro">
+        Interested in working together or discussing an opportunity?
+        Feel free to reach out.
+      </p>
+      <p>
+        <a href="https://www.linkedin.com/" target="_blank">LinkedIn</a>
+        &nbsp; · &nbsp;
+        <a href="https://github.com/optxal" target="_blank">GitHub</a>
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      © 2026 Camden Eggers · Music Technology Portfolio
+    </div>
+  </footer>
+</body>
+</html>
