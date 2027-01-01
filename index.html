@@ -85,11 +85,13 @@
     .project-media figure { margin:0; min-width:0; }
     .project-media figcaption { margin-top:8px; color:var(--muted); font-size:12px; line-height:1.45; }
     .recording-media { max-width:760px; }
-    .recording-media img { max-height:420px; object-fit:cover; object-position:center 48%; }
-    .skateboard-gallery { display:grid; grid-template-columns:minmax(0,1.55fr) minmax(190px,.8fr); gap:14px; align-items:stretch; }
-    .skateboard-gallery .main-shot img { aspect-ratio:4/3; }
+    .recording-media img { display:block; width:100%; height:auto; max-height:none; object-fit:contain; object-position:center; background:#111518; }
+    .skateboard-detail-layout { display:grid; grid-template-columns:minmax(220px,.8fr) minmax(0,1.35fr); gap:26px; align-items:start; }
+    .skateboard-copy { min-width:0; }
+    .skateboard-gallery { display:grid; grid-template-columns:minmax(0,1.55fr) minmax(150px,.8fr); gap:14px; align-items:start; min-width:0; }
+    .skateboard-gallery .main-shot img { aspect-ratio:4/3; object-fit:cover; }
     .skateboard-gallery .support-shots { display:grid; grid-template-rows:1fr 1fr; gap:14px; }
-    .skateboard-gallery .support-shots img { aspect-ratio:4/3; }
+    .skateboard-gallery .support-shots img { aspect-ratio:4/3; object-fit:cover; }
     .qlab-gallery { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:22px; }
     .qlab-gallery img { aspect-ratio:16/10; object-fit:contain; background:#111518; }
     .download-row { display:flex; align-items:center; flex-wrap:wrap; gap:12px; margin-top:20px; padding:16px 18px; background:var(--panel-raised); border:1px solid var(--line-blue); border-radius:8px; }
@@ -97,10 +99,11 @@
     .download-link:hover { background:rgba(67,137,232,.22); }
     .download-note { color:var(--muted); font-size:12px; }
     @media (max-width:680px) {
-      .skateboard-gallery { grid-template-columns:1fr; }
+      .skateboard-detail-layout { grid-template-columns:1fr; gap:18px; }
+      .skateboard-gallery { grid-template-columns:minmax(0,1.55fr) minmax(120px,.8fr); }
       .skateboard-gallery .support-shots { grid-template-columns:1fr 1fr; grid-template-rows:auto; }
       .qlab-gallery { grid-template-columns:1fr; }
-      .recording-media img { max-height:300px; }
+      .recording-media img { max-height:none; }
     }
   </style>
 </head>
@@ -227,13 +230,17 @@
       </article>
 
       <article class="detail">
-        <div class="meta">Experimental recording · DIY transducer</div><h3>Skateboard Contact Microphone</h3>
-        <p>A hands-on contact-microphone build involving soldering, wiring, and mounting a transducer to a skateboard to explore vibration as a sound source.</p>
-        <div class="project-media skateboard-gallery">
-          <figure class="main-shot"><img src="assets/skateboard-contact-mic-closeup.webp" alt="Close-up of the skateboard contact microphone wiring, transducer, and mounted connectors"><figcaption>Contact microphone wiring and transducer installation.</figcaption></figure>
-          <div class="support-shots">
-            <figure><img src="assets/skateboard-contact-mic-board.webp" alt="Full skateboard deck showing the mounted contact microphone and wiring"><figcaption>Full-board installation.</figcaption></figure>
-            <figure><img src="assets/skateboard-contact-mic-underside.webp" alt="Underside of the skateboard showing drilled mounting holes and connector hardware"><figcaption>Mounting and connector hardware.</figcaption></figure>
+        <div class="skateboard-detail-layout">
+          <div class="skateboard-copy">
+            <div class="meta">Experimental recording · DIY transducer</div><h3>Skateboard Contact Microphone</h3>
+            <p>A hands-on contact-microphone build involving soldering, wiring, and mounting a transducer to a skateboard to explore vibration as a sound source.</p>
+          </div>
+          <div class="project-media skateboard-gallery">
+            <figure class="main-shot"><img src="assets/skateboard-contact-mic-closeup.webp" alt="Close-up of the skateboard contact microphone wiring, transducer, and mounted connectors"><figcaption>Contact microphone wiring and transducer installation.</figcaption></figure>
+            <div class="support-shots">
+              <figure><img src="assets/skateboard-contact-mic-board.webp" alt="Full skateboard deck showing the mounted contact microphone and wiring"><figcaption>Full-board installation.</figcaption></figure>
+              <figure><img src="assets/skateboard-contact-mic-underside.webp" alt="Underside of the skateboard showing drilled mounting holes and connector hardware"><figcaption>Mounting and connector hardware.</figcaption></figure>
+            </div>
           </div>
         </div>
       </article>
