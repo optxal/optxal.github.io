@@ -78,6 +78,30 @@
     .viewer-help { position:absolute; bottom:12px; left:0; right:0; text-align:center; color:#9ba5ad; font-size:12px; pointer-events:none; }
     @media (max-width:760px) { nav { align-items:flex-start; flex-direction:column; padding:16px 0; } .nav-links { gap:12px 16px; } }
     @media (max-width:650px) { .projects,.detail-grid,.patch-visuals { grid-template-columns:1fr; } .hero { padding:75px 0; } section { padding:52px 0; } .detail { padding:20px; } .viewer { padding:68px 10px 32px; } .viewer-toolbar { right:10px; } }
+
+    /* Project media added Jan 2027 */
+    .project-media { margin-top:20px; }
+    .project-media img { display:block; width:100%; height:100%; object-fit:cover; border-radius:7px; border:1px solid rgba(255,255,255,.08); }
+    .project-media figure { margin:0; min-width:0; }
+    .project-media figcaption { margin-top:8px; color:var(--muted); font-size:12px; line-height:1.45; }
+    .recording-media { max-width:760px; }
+    .recording-media img { max-height:420px; object-fit:cover; object-position:center 48%; }
+    .skateboard-gallery { display:grid; grid-template-columns:minmax(0,1.55fr) minmax(190px,.8fr); gap:14px; align-items:stretch; }
+    .skateboard-gallery .main-shot img { aspect-ratio:4/3; }
+    .skateboard-gallery .support-shots { display:grid; grid-template-rows:1fr 1fr; gap:14px; }
+    .skateboard-gallery .support-shots img { aspect-ratio:4/3; }
+    .qlab-gallery { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:22px; }
+    .qlab-gallery img { aspect-ratio:16/10; object-fit:contain; background:#111518; }
+    .download-row { display:flex; align-items:center; flex-wrap:wrap; gap:12px; margin-top:20px; padding:16px 18px; background:var(--panel-raised); border:1px solid var(--line-blue); border-radius:8px; }
+    .download-link { display:inline-flex; align-items:center; gap:9px; padding:9px 14px; border:1px solid var(--accent-strong); border-radius:6px; background:var(--accent-soft); font-weight:700; }
+    .download-link:hover { background:rgba(67,137,232,.22); }
+    .download-note { color:var(--muted); font-size:12px; }
+    @media (max-width:680px) {
+      .skateboard-gallery { grid-template-columns:1fr; }
+      .skateboard-gallery .support-shots { grid-template-columns:1fr 1fr; grid-template-rows:auto; }
+      .qlab-gallery { grid-template-columns:1fr; }
+      .recording-media img { max-height:300px; }
+    }
   </style>
 </head>
 <body>
@@ -199,23 +223,25 @@
         <div class="meta">Music production · Mixing · DAW workflows</div><h3>DAW Workflows &amp; Audio Engineering</h3>
         <p>Experience across FL Studio, Reaper, and Pro Tools, applying different DAW environments to music production and audio engineering. Work includes synthesis, arrangement, mixing, vocal and voice editing, signal processing, and basic mastering.</p>
         <div class="detail-grid"><div><strong>FL Studio</strong><ul><li>Music production and arrangement</li><li>Synthesis and sound selection</li><li>Mixing and mastering</li></ul></div><div><strong>Reaper &amp; Pro Tools</strong><ul><li>Basic mixing and session workflows</li><li>Vocal and voice editing</li><li>Basic mastering and processing</li></ul></div></div>
+        <div class="project-media recording-media"><figure><img src="assets/recording-audio-engineering.webp" alt="Digital audio workstation arrangement showing a multitrack music production session and automation lanes"><figcaption>Multitrack production session with arrangement, processing, and automation.</figcaption></figure></div>
       </article>
 
       <article class="detail">
         <div class="meta">Experimental recording · DIY transducer</div><h3>Skateboard Contact Microphone</h3>
         <p>A hands-on contact-microphone build involving soldering, wiring, and mounting a transducer to a skateboard to explore vibration as a sound source.</p>
+        <div class="project-media skateboard-gallery">
+          <figure class="main-shot"><img src="assets/skateboard-contact-mic-closeup.webp" alt="Close-up of the skateboard contact microphone wiring, transducer, and mounted connectors"><figcaption>Contact microphone wiring and transducer installation.</figcaption></figure>
+          <div class="support-shots">
+            <figure><img src="assets/skateboard-contact-mic-board.webp" alt="Full skateboard deck showing the mounted contact microphone and wiring"><figcaption>Full-board installation.</figcaption></figure>
+            <figure><img src="assets/skateboard-contact-mic-underside.webp" alt="Underside of the skateboard showing drilled mounting holes and connector hardware"><figcaption>Mounting and connector hardware.</figcaption></figure>
+          </div>
+        </div>
       </article>
     </section>
 
     <section id="sound-design">
       <div class="eyebrow">04 / Sound Design &amp; Production</div><h2>Sound Design &amp; Production</h2>
       <p class="section-intro">Sound for performance and media, with an emphasis on creative construction, editing, cue organization, and playback.</p>
-      <article class="detail">
-        <div class="meta">Theatrical sound · QLab</div><h3>The 39 Steps</h3>
-        <p>A theatrical sound design project involving cue preparation and playback organization in QLab. The work focused on structuring sound cues for a production context and preparing a playback session around the show's sound requirements.</p>
-        <div class="detail-grid"><div><strong>Project elements</strong><ul><li>QLab cue programming</li><li>Playback organization</li><li>Sound cue preparation</li><li>Production-oriented session structure</li></ul></div><div><strong>Supporting material</strong><ul><li>QLab workspace screenshots</li><li>Project cue list and sound documentation</li><li>QLab project file</li></ul></div></div>
-        <div class="media-note">QLab screenshots and the project file are ready to be added as supporting material.</div>
-      </article>
       <article class="detail">
         <div class="meta">Game audio · Sound redesign · SFX production</div>
         <h3>Video Game Audio — Sound Redesign</h3>
@@ -226,7 +252,20 @@
         </div>
         <div class="media-note">Video comparison and supporting images will be added when the final presentation files are ready.</div>
       </article>
-    </section>
+          <article class="detail">
+        <div class="meta">Theatrical sound · QLab</div><h3>The 39 Steps</h3>
+        <p>A theatrical sound design project involving cue preparation and playback organization in QLab. The work focused on structuring sound cues for a production context and preparing a playback session around the show's sound requirements.</p>
+        <div class="detail-grid"><div><strong>Project elements</strong><ul><li>QLab cue programming</li><li>Playback organization</li><li>Sound cue preparation</li><li>Production-oriented session structure</li></ul></div><div><strong>Supporting material</strong><ul><li>QLab workspace screenshots</li><li>Project cue list and sound documentation</li><li>QLab project file</li></ul></div></div>
+        <div class="project-media qlab-gallery">
+          <figure><img src="assets/39-steps-qlab-workspace.webp" alt="QLab 5 workspace showing the cue list for The 39 Steps"><figcaption>QLab 5 playback workspace and cue programming.</figcaption></figure>
+          <figure><img src="assets/39-steps-cue-list.webp" alt="The 39 Steps sound cue documentation spreadsheet showing scenes, sound descriptions, and QLab approach"><figcaption>Sound cue documentation and playback approach.</figcaption></figure>
+        </div>
+        <div class="download-row">
+          <a class="download-link" href="downloads/39-steps-qlab5-project.zip" download>↓ Download QLab 5 Project (.zip)</a>
+          <span class="download-note">Includes the QLab project file and its audio media folder.</span>
+        </div>
+      </article>
+</section>
 
     <section id="spatial-audio">
       <div class="eyebrow">05 / Spatial &amp; Interactive Audio</div><h2>Spatial &amp; Interactive Audio</h2>
