@@ -84,14 +84,16 @@
     .project-media img { display:block; width:100%; height:100%; object-fit:cover; border-radius:7px; border:1px solid rgba(255,255,255,.08); }
     .project-media figure { margin:0; min-width:0; }
     .project-media figcaption { margin-top:8px; color:var(--muted); font-size:12px; line-height:1.45; }
-    .recording-media { max-width:760px; }
-    .recording-media img { display:block; width:100%; height:auto; max-height:none; object-fit:contain; object-position:center; background:#111518; }
-    .skateboard-detail-layout { display:grid; grid-template-columns:minmax(220px,.8fr) minmax(0,1.35fr); gap:26px; align-items:start; }
+    .recording-media { width:100%; max-width:900px; margin:24px auto 0; }
+    .recording-media figure { width:100%; text-align:center; }
+    .recording-media img { display:block; width:100%; height:auto; max-height:none; object-fit:contain; object-position:center; background:#111518; margin:0 auto; }
+    .recording-media figcaption { text-align:center; }
+    .skateboard-detail-layout { display:grid; grid-template-columns:minmax(220px,.8fr) minmax(0,1.55fr); gap:26px; align-items:start; }
     .skateboard-copy { min-width:0; }
-    .skateboard-gallery { display:grid; grid-template-columns:minmax(0,1.55fr) minmax(150px,.8fr); gap:14px; align-items:start; min-width:0; }
-    .skateboard-gallery .main-shot img { aspect-ratio:4/3; object-fit:cover; }
-    .skateboard-gallery .support-shots { display:grid; grid-template-rows:1fr 1fr; gap:14px; }
-    .skateboard-gallery .support-shots img { aspect-ratio:4/3; object-fit:cover; }
+    .skateboard-gallery { display:grid; grid-template-columns:minmax(0,1.7fr) minmax(0,.8fr); gap:14px; align-items:start; min-width:0; }
+    .skateboard-gallery .main-shot img { aspect-ratio:1 / 1; object-fit:cover; }
+    .skateboard-gallery .support-shots { display:grid; grid-template-rows:auto auto; gap:10px; min-width:0; }
+    .skateboard-gallery .support-shots img { aspect-ratio:1 / 1; object-fit:cover; }
     .qlab-gallery { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:22px; }
     .qlab-gallery img { aspect-ratio:16/10; object-fit:contain; background:#111518; }
     .download-row { display:flex; align-items:center; flex-wrap:wrap; gap:12px; margin-top:20px; padding:16px 18px; background:var(--panel-raised); border:1px solid var(--line-blue); border-radius:8px; }
@@ -100,8 +102,8 @@
     .download-note { color:var(--muted); font-size:12px; }
     @media (max-width:680px) {
       .skateboard-detail-layout { grid-template-columns:1fr; gap:18px; }
-      .skateboard-gallery { grid-template-columns:minmax(0,1.55fr) minmax(120px,.8fr); }
-      .skateboard-gallery .support-shots { grid-template-columns:1fr 1fr; grid-template-rows:auto; }
+      .skateboard-gallery { grid-template-columns:minmax(0,1.7fr) minmax(0,.8fr); gap:10px; }
+      .skateboard-gallery .support-shots { grid-template-columns:1fr; grid-template-rows:auto auto; gap:8px; }
       .qlab-gallery { grid-template-columns:1fr; }
       .recording-media img { max-height:none; }
     }
